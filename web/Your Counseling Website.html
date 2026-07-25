@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)file:///C:/Users/ASUS/Downloads/1%20st%20project/1%20st%20project/apple.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Your Counseling Website</title>
+    <link rel="stylesheet" href="style.css"
+    
+</head>
+<body>
+    <div id="main-content">
+        <div class="logo">Echo Minds</div>
+        <!-- Header Section -->
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="file:///C:/Users/ASUS/Downloads/1%20st%20project/1%20st%20project/apple.html#home">Home</a></li>
+                    <li><a href="C:\Users\ASUS\Downloads\1 st project\about.html">About</a></li>
+                    <li><a href="file:///C:/Users/ASUS/Downloads/1%20st%20project/1%20st%20project/apple.html#services">Services</a></li>
+                    <li><a href="file:///C:/Users/ASUS/Downloads/1%20st%20project/1%20st%20project/apple.html#blog">Blog</a></li>
+                    <li><a href="file:///C:/Users/ASUS/Downloads/1%20st%20project/1%20st%20project/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <span class="ata" onclick="showLogin()">Book a Session</span>
+        </header>
+        <br><br><br><br><br><br><br><br>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Helping You Find Clarity and Inner Peace</h1>
+                <p><h2>Professional, confidential counseling services to guide you through life's challenges.</h2></p>
+                <br><br>
+                <span class="cta" onclick="showLogin()">Schedule a Free Consultation</span>
+            </div>
+        </section>
+
+        <!-- Introduction Section -->
+        <section id="intro">
+            <h2>Welcome to Echo Minds</h2>
+            <br>
+            <p><h3>Our licensed therapists are here to help you navigate emotional struggles, manage stress, and develop healthier relationships. Explore our services tailored to your unique needs.</h3></p></section>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services">
+            <h2>Our Counseling Services</h2>
+            <div class="service-cards">
+                <div class="service-card">
+                    <h3>Individual Therapy</h3>
+                    <p>One-on-one sessions to support your mental and emotional well-being.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Couples Counseling</h3>
+                    <p>Helping couples develop healthier communication and stronger relationships.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Stress Management</h3>
+                    <p>Learn practical techniques to manage stress and improve your well-being.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials">
+            <h2>What Our Clients Say</h2>
+            <div class="testimonial">
+                <p>"The counseling sessions have changed my life. I feel more in control now."</p>
+                <p>- A.S.</p>
+            </div>
+            <div class="testimonial">
+                <p>"Thanks to my therapist, I have a better understanding of myself and my emotions."</p>
+                <p>- J.K.</p>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog">
+            <h2>Explore Our Mental Health Resources</h2>
+            <div class="blog-preview">
+                <h3>5 Tips for Managing Anxiety</h3>
+                <p>Learn practical strategies to reduce anxiety and improve your well-being.</p>
+                <a href="file:///C:/Users/ASUS/Downloads/1%20st%20project/1%20st%20project/apple.html#">Read More</a>
+            </div>
+            <div class="blog-preview">
+                <h3>Understanding the Therapy Process</h3>
+                <p>Discover what to expect from your first therapy session.</p>
+                <a href="file:///C:/Users/ASUS/Downloads/1%20st%20project/1%20st%20project/apple.html#">Read More</a>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer>
+             <div class="contact-info">
+                <p>Email: info@psychologycounseling.com</p>
+                <p>Phone: +123 456 7890
+                </p><p>Address: 123 king street,colombo 7,Sri lanka.</p>
+            </div>
+            <div class="icons">
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+            </div>
+
+<script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+        </footer>
+    </div>
+
+    <!-- Login Section -->
+    
+    
+    <div id="login-content" class="hidden">
+        <div class="login-container">
+            <h2>Login</h2>
+            <form action="file:///C:/login" method="POST">
+                <input type="text" name="username" placeholder="Username" required="">
+                <input type="password" name="password" placeholder="Password" required="">
+                <button type="submit">Login</button>
+            </form>
+            <button onclick="showMain()">Back to Home</button>
+        </div>
+    </div>
+
+    <script>
+        function showLogin() {
+            document.getElementById('main-content').classList.add('hidden');
+            document.getElementById('login-content').classList.remove('hidden');
+        }
+
+        function showMain() {
+            document.getElementById('login-content').classList.add('hidden');
+            document.getElementById('main-content').classList.remove('hidden');
+        }
+    </script>
+
+
+</body></html>

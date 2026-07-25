@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Your Counseling Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #5C9EAD;
+            padding: 10px 20px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .cta {
+            background-color: #F7B32B;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        #hero {
+            background: url('your-image.jpg') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        #hero h1 {
+            font-size: 2.5rem;
+        }
+
+        #hero p {
+            margin: 20px 0;
+        }
+
+        #intro, #services, #testimonials, #blog, footer {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .service-cards {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            background-color: #f4f4f4;
+            padding: 20px;
+            margin: 10px;
+            border-radius: 10px;
+            flex-basis: 30%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial {
+            margin: 20px;
+        }
+
+        .blog-preview {
+            margin: 20px;
+        }
+
+        footer {
+            background-color: #5C9EAD;
+            color: white;
+        }
+
+        .social-media a {
+            color: white;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo">Your Logo</div>
+    <!-- Header Section -->
+    <header>
+        
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#contact" class="cta">Book a Session</a>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Helping You Find Clarity and Inner Peace</h1>
+            <p>Professional, confidential counseling services to guide you through life's challenges.</p>
+            <a href="#contact" class="cta">Schedule a Free Consultation</a>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="intro">
+        <h2>Welcome to [Your Brand Name]</h2>
+        <p>Our licensed therapists are here to help you navigate emotional struggles, manage stress, and develop healthier relationships. Explore our services tailored to your unique needs.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Counseling Services</h2>
+        <div class="service-cards">
+            <div class="service-card">
+                <h3>Individual Therapy</h3>
+                <p>One-on-one sessions to support your mental and emotional well-being.</p>
+            </div>
+            <div class="service-card">
+                <h3>Couples Counseling</h3>
+                <p>Helping couples develop healthier communication and stronger relationships.</p>
+            </div>
+            <div class="service-card">
+                <h3>Stress Management</h3>
+                <p>Learn practical techniques to manage stress and improve your well-being.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonial">
+            <p>"The counseling sessions have changed my life. I feel more in control now."</p>
+            <p>- A.S.</p>
+        </div>
+        <div class="testimonial">
+            <p>"Thanks to my therapist, I have a better understanding of myself and my emotions."</p>
+            <p>- J.K.</p>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog">
+        <h2>Explore Our Mental Health Resources</h2>
+        <div class="blog-preview">
+            <h3>5 Tips for Managing Anxiety</h3>
+            <p>Learn practical strategies to reduce anxiety and improve your well-being.</p>
+            <a href="#">Read More</a>
+        </div>
+        <div class="blog-preview">
+            <h3>Understanding the Therapy Process</h3>
+            <p>Discover what to expect from your first therapy session.</p>
+            <a href="#">Read More</a>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="contact-info">
+            <p>Email: contact@yourcounselingwebsite.com</p>
+            <p>Phone: (123) 456-7890</p>
+            <p>Location: 123 Counseling Street, City</p>
+        </div>
+        <div class="social-media">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+</body>
+</html>
+```
+

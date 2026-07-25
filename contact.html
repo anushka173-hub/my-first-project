@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contact Us - Echo Minds</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="interactive.css">
+</head>
+<body>
+    <div id="main-content">
+            
+        <!-- Header Section -->
+        <header>
+            <div class="logo">Echo Minds</div>    
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="service.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <span class="ata"><a href="loging.html">Book a Session</a></span>
+        </header>
+
+        <!-- Hero Header -->
+        <section class="contact-hero">
+            <h1>Get in Touch</h1>
+            <p>Have questions or need assistance? Reach out to our compassionate team today. We're here to help.</p>
+        </section>
+
+        <!-- Main 2-Column Container -->
+        <main class="contact-container">
+
+            <!-- Left Column: Contact Information -->
+            <div class="contact-info-card">
+                <h2>Contact Information</h2>
+                
+                <div class="info-item">
+                    <div class="info-item-icon">📍</div>
+                    <div class="info-item-text">
+                        <h4>Our Location</h4>
+                        <p>123 King Street, Colombo 7, Sri Lanka.</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-item-icon">📞</div>
+                    <div class="info-item-text">
+                        <h4>Phone Number</h4>
+                        <p>+123 456 7890 / +94 11 234 5678</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-item-icon">📧</div>
+                    <div class="info-item-text">
+                        <h4>Email Address</h4>
+                        <p>info@psychologycounseling.com</p>
+                    </div>
+                </div>
+
+                <!-- Office Hours -->
+                <div class="hours-box">
+                    <h4>🕒 Office & Session Hours</h4>
+                    <div class="hours-row">
+                        <span>Monday - Friday:</span>
+                        <strong>8:00 AM - 7:00 PM</strong>
+                    </div>
+                    <div class="hours-row">
+                        <span>Saturday:</span>
+                        <strong>9:00 AM - 4:00 PM</strong>
+                    </div>
+                    <div class="hours-row">
+                        <span>Sunday:</span>
+                        <strong>Emergency Only</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Professional Contact Form -->
+            <div class="contact-form-card">
+                <h2>Send Us a Message</h2>
+                <p class="sub">Fill out the form below and our team will get back to you within 24 hours.</p>
+
+                <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                    <div class="form-group">
+                        <label for="contact-name">Full Name</label>
+                        <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-email">Email Address</label>
+                        <input type="email" id="contact-email" name="email" placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-subject">Inquiry Type</label>
+                        <select id="contact-subject">
+                            <option value="general">General Inquiry</option>
+                            <option value="individual">Individual Therapy</option>
+                            <option value="couples">Couples Counseling</option>
+                            <option value="family">Family Counseling</option>
+                            <option value="other">Other Questions</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-message">Your Message</label>
+                        <textarea id="contact-message" name="message" rows="5" placeholder="How can we assist you?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+
+        </main>
+
+        <!-- Footer Section -->
+        <footer>
+            <div class="contact-info">
+                <p>&copy; 2024 Echo Minds. All rights reserved.</p>
+                <p>Email: info@psychologycounseling.com | Phone: +123 456 7890</p>
+            </div>
+            <div class="icons">
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+            </div>
+
+            <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+        </footer>
+    </div>
+
+    <!-- Interactive Features JS -->
+    <script src="interactive.js"></script>
+    <script>
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value.trim();
+            const email = document.getElementById('contact-email').value.trim();
+            const subject = document.getElementById('contact-subject').value;
+            
+            showCustomModal(
+                'Message Sent Successfully!',
+                'Thank you for contacting Echo Minds. Our team will respond to your inquiry via email shortly.',
+                {
+                    'Name': name,
+                    'Email': email,
+                    'Inquiry': subject.toUpperCase(),
+                    'Status': 'Received'
+                },
+                'index.html'
+            );
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Echo Minds</title>
+    <link rel="stylesheet" href="style333.css">
+    <link rel="stylesheet" href="interactive.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">Echo Minds</div>    
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <span class="ata"><a href="loging.html">Book a Session</a></span>
+    </header>
+
+    <!-- Login Section -->
+    <div id="login-content">
+        <div class="login-container">
+            <h2>Sign In</h2>
+            <form action="book.html" method="GET">
+                <input type="text" name="username" placeholder="Username / Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <div class="forgot">
+                    <section>
+                        <input type="checkbox" id="check">
+                        <label for="check">Remember me</label>
+                    </section>
+                    <section>
+                        <a href="#">Forgot password?</a>
+                    </section>
+                </div>
+                <button type="submit">Login</button>
+            </form>
+            <a href="index.html"><button type="button" class="btn-secondary">Back to Home</button></a>
+            <div class="sign-up-link">
+                <p>Don't have an account? <a href="#">Sign Up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Features JS -->
+    <script src="interactive.js"></script>
+</body>
+</html>

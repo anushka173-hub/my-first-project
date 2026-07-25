@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Echo Minds</title>
+    <link rel="stylesheet" href="styles888.css">
+    <link rel="stylesheet" href="interactive.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">Echo Minds</div>    
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <span class="ata"><a href="loging.html">Book a Session</a></span>
+    </header>
+
+    <!-- Booking Hero Banner -->
+    <section class="booking-hero">
+        <h1>Book Your Counseling Session</h1>
+        <p>Take the first step toward mental clarity with our step-by-step confidential booking system.</p>
+    </section>
+
+    <!-- Booking Card Container -->
+    <div class="booking-container">
+        
+        <!-- Step Progress Bar -->
+        <div class="step-indicator">
+            <div class="step-indicator-item active" id="ind-step1"><span class="step-num">1</span> Type</div>
+            <div class="step-indicator-item" id="ind-step2"><span class="step-num">2</span> Concerns</div>
+            <div class="step-indicator-item" id="ind-step3"><span class="step-num">3</span> Recommendation</div>
+            <div class="step-indicator-item" id="ind-step4"><span class="step-num">4</span> Confirm</div>
+        </div>
+
+        <!-- Step 1: Choose Counseling Type -->
+        <div class="step" id="step1">
+            <h3>Select Counseling Format</h3>
+            <p class="step-desc">Choose whether you prefer an in-person physical consultation or an online video session.</p>
+            
+            <div class="choice-cards-grid">
+                <div class="choice-card-item" onclick="chooseType('physical')">
+                    <div class="choice-card-icon">🏢</div>
+                    <h4>Physical Counseling</h4>
+                    <p>In-person 1-on-1 session at our serene clinic in Colombo 7, Sri Lanka.</p>
+                </div>
+                <div class="choice-card-item" onclick="chooseType('online')">
+                    <div class="choice-card-icon">💻</div>
+                    <h4>Online Counseling</h4>
+                    <p>Secure encrypted video consultation from the comfort & privacy of your home.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2: Diagnostic Questionnaire -->
+        <div class="step" id="step2" style="display: none;">
+            <h3>Tell Us About Your Concerns</h3>
+            <p class="step-desc">Help us understand your current situation so we can match you with the right specialist.</p>
+            
+            <div class="question-group">
+                <label for="question1">1. How often do you feel anxious, overwhelmed, or stressed?</label>
+                <select id="question1">
+                    <option value="">-- Select Response --</option>
+                    <option value="often">Almost Daily / Frequently</option>
+                    <option value="sometimes">Sometimes / During Work</option>
+                    <option value="rarely">Rarely / Mildly</option>
+                </select>
+            </div>
+
+            <div class="question-group">
+                <label for="question2">2. How would you describe your overall mood over the past month?</label>
+                <select id="question2">
+                    <option value="">-- Select Response --</option>
+                    <option value="stable">Stable & Calm</option>
+                    <option value="low">Frequently Low / Sad</option>
+                    <option value="fluctuating">Fluctuating & Unpredictable</option>
+                </select>
+            </div>
+
+            <div class="question-group">
+                <label for="question3">3. Have you experienced significant changes in sleep patterns or focus?</label>
+                <select id="question3">
+                    <option value="">-- Select Response --</option>
+                    <option value="yes">Yes, Insomnia or Fatigue</option>
+                    <option value="no">No, Normal Sleep</option>
+                    <option value="sometimes">Intermittent Disruption</option>
+                </select>
+            </div>
+
+            <div class="button-container-pro">
+                <button class="btn-next-step" onclick="goToStep('step2', 'step3', 'ind-step3')">Next &rarr;</button>
+            </div>
+        </div>
+
+        <!-- Step 3: Counseling Category Display -->
+        <div class="step" id="step3" style="display: none;">
+            <h3>Recommended Counseling Category</h3>
+            <p class="step-desc">Based on your diagnostic responses, we have highlighted the optimal service for you:</p>
+            
+            <div class="recommendation-box">
+                <label for="result-category">Matched Specialization:</label>
+                <select id="result-category">
+                    <option value="anxiety">Anxiety & Stress Management</option>
+                    <option value="depression">Depression & Mood Therapy</option>
+                    <option value="relationship">Relationships & Family Counseling</option>
+                    <option value="mindfulness">Mindfulness & Personal Growth</option>
+                </select>
+            </div>
+            
+            <div class="button-container-pro">
+                <button class="btn-next-step" onclick="goToStep('step3', 'step4', 'ind-step4')">Proceed to Booking &rarr;</button>
+            </div>
+        </div>
+
+        <!-- Step 4: Booking and Payment -->
+        <div class="step" id="step4" style="display: none;">
+            <h3>Complete Your Appointment</h3>
+            <p class="step-desc">Please provide your details and select a convenient appointment date and time slot.</p>
+            
+            <div class="form-input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="example@email.com" required>
+            </div>
+
+            <div class="form-input-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="+94 7X XXX XXXX" required>
+            </div>
+
+            <!-- Date & Time Slot Picker -->
+            <div class="form-input-group">
+                <label for="appointment-date">Preferred Date</label>
+                <input type="date" id="appointment-date" required>
+            </div>
+
+            <div class="form-input-group">
+                <label>Select Time Slot</label>
+                <div class="time-slots-container">
+                    <div class="time-slot active-slot" onclick="selectTimeSlot(this, '09:00 AM')">09:00 AM</div>
+                    <div class="time-slot" onclick="selectTimeSlot(this, '11:00 AM')">11:00 AM</div>
+                    <div class="time-slot" onclick="selectTimeSlot(this, '02:00 PM')">02:00 PM</div>
+                    <div class="time-slot" onclick="selectTimeSlot(this, '04:00 PM')">04:00 PM</div>
+                    <div class="time-slot" onclick="selectTimeSlot(this, '06:00 PM')">06:00 PM</div>
+                </div>
+            </div>
+
+            <h4 style="margin-top: 25px; color: #0f172a;">Payment Details</h4>
+            <div class="form-input-group">
+                <label for="payment-method">Payment Method</label>
+                <select id="payment-method" onchange="togglePaymentFields()">
+                    <option value="credit-card">Credit Card / Debit Card</option>
+                    <option value="paypal">PayPal</option>
+                </select>
+            </div>
+
+            <!-- Credit Card Fields -->
+            <div id="credit-card-details" class="payment-box-pro">
+                <div class="form-input-group">
+                    <label for="card-name">Cardholder Name</label>
+                    <input type="text" id="card-name" placeholder="Name on Card">
+                </div>
+
+                <div class="form-input-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19" oninput="formatCardNumber(this)">
+                </div>
+
+                <div class="form-row">
+                    <div class="half-width form-input-group">
+                        <label for="expiry">Expiry Date</label>
+                        <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" oninput="formatExpiry(this)">
+                    </div>
+                    <div class="half-width form-input-group">
+                        <label for="cvv">CVV</label>
+                        <input type="password" id="cvv" placeholder="123" maxlength="4">
+                    </div>
+                </div>
+            </div>
+
+            <!-- PayPal Note -->
+            <div id="paypal-details" class="payment-box-pro" style="display: none;">
+                <p class="paypal-info-pro">You will be redirected to PayPal to complete your payment securely after clicking Confirm Appointment.</p>
+            </div>
+
+            <div class="button-container-pro">
+                <button class="btn-next-step" onclick="submitBookingForm()">Confirm Appointment & Pay &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="contact-info">
+            <p>&copy; 2024 Echo Minds. All rights reserved.</p>
+            <p>Email: info@psychologycounseling.com | Phone: +123 456 7890</p>
+        </div>
+        <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    </footer>
+
+    <!-- Interactive Features JS -->
+    <script src="interactive.js"></script>
+    <script>
+        // Set default date to today
+        document.addEventListener('DOMContentLoaded', () => {
+            const dateInput = document.getElementById('appointment-date');
+            if (dateInput) {
+                const today = new Date().toISOString().split('T')[0];
+                dateInput.value = today;
+                dateInput.min = today;
+            }
+            window.selectedTimeSlot = '09:00 AM';
+        });
+
+        function chooseType(type) {
+            goToStep('step1', 'step2', 'ind-step2');
+        }
+
+        function goToStep(currentStepId, nextStepId, activeIndId) {
+            document.getElementById(currentStepId).style.display = 'none';
+            document.getElementById(nextStepId).style.display = 'block';
+            
+            if (activeIndId) {
+                const indicators = document.querySelectorAll('.step-indicator-item');
+                indicators.forEach(ind => ind.classList.remove('active'));
+                document.getElementById(activeIndId).classList.add('active');
+            }
+        }
+
+        function togglePaymentFields() {
+            const method = document.getElementById('payment-method').value;
+            const cardDetails = document.getElementById('credit-card-details');
+            const paypalDetails = document.getElementById('paypal-details');
+
+            if (method === 'credit-card') {
+                cardDetails.style.display = 'block';
+                paypalDetails.style.display = 'none';
+            } else {
+                cardDetails.style.display = 'none';
+                paypalDetails.style.display = 'block';
+            }
+        }
+
+        function formatCardNumber(input) {
+            let value = input.value.replace(/\D/g, '');
+            let formatted = '';
+            for (let i = 0; i < value.length; i++) {
+                if (i > 0 && i % 4 === 0) {
+                    formatted += ' ';
+                }
+                formatted += value[i];
+            }
+            input.value = formatted;
+        }
+
+        function formatExpiry(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                input.value = value.substring(0, 2) + '/' + value.substring(2, 4);
+            } else {
+                input.value = value;
+            }
+        }
+
+        function submitBookingForm() {
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const date = document.getElementById('appointment-date').value;
+            const timeSlot = window.selectedTimeSlot || '09:00 AM';
+            const method = document.getElementById('payment-method').value;
+
+            if (!name || !email || !phone || !date) {
+                alert('Please complete your name, email, phone number, and appointment date.');
+                return;
+            }
+
+            if (method === 'credit-card') {
+                const cardName = document.getElementById('card-name').value.trim();
+                const cardNumber = document.getElementById('card-number').value.trim();
+                const expiry = document.getElementById('expiry').value.trim();
+                const cvv = document.getElementById('cvv').value.trim();
+
+                if (!cardName || !cardNumber || !expiry || !cvv) {
+                    alert('Please fill out all Credit Card details.');
+                    return;
+                }
+            }
+
+            const refNo = 'EM-' + Math.floor(100000 + Math.random() * 900000);
+
+            showCustomModal(
+                'Appointment Confirmed!',
+                'Your counseling session has been successfully scheduled with Echo Minds.',
+                {
+                    'Ref No': refNo,
+                    'Name': name,
+                    'Date & Time': date + ' (' + timeSlot + ')',
+                    'Payment Method': method === 'credit-card' ? 'Credit Card' : 'PayPal'
+                },
+                'index.html'
+            );
+        }
+    </script>
+</body>
+</html>
